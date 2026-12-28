@@ -11,7 +11,7 @@
 <header><div class="brand"><span class="logo">MMY</span> Sistem HR</div><div class="avatar" aria-label="Profil pengguna">HR</div></header>
 <main class="shell">
 <div class="crumb">HR &nbsp; / &nbsp; Attendance</div>
-<div class="heading"><div><h1>Attendance</h1><p>Mulakan hari anda dengan satu check-in.</p></div><span class="badge" id="status">Belum clock in</span></div>
+<div class="heading"><div><h1>Attendance</h1></div><span class="badge" id="status">Belum clock in</span></div>
 <div class="grid">
 <section class="card"><div class="card-head"><h2>Rekod kehadiran</h2><span style="color:var(--muted);font-size:12px">Waktu peranti</span></div><div class="body">
 <div class="clock"><strong id="clock">--:--:--</strong><span id="date"></span></div>
